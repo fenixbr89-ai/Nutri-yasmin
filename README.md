@@ -7,7 +7,7 @@ Página de vendas (HTML estático) do Guia para Perder 10 Quilos, edição de Na
 
 ## Antes de publicar
 
-1. Troque `https://SEU-LINK-DE-CHECKOUT-AQUI` pelo link do checkout (Hotmart, Kiwify etc.).
+1. Checkout na Cakto: https://pay.cakto.com.br/nkwtvxk_1406708 (botão "Comprar agora").
 2. Coloque prints reais de clientes deste guia na seção "Quem já preparou, aprovou!".
 
 ## Como publicar
